@@ -1,4 +1,4 @@
-**Summary:** You should use `-R` whenever you use the jobs feature, because `-R` checks whether or not the courses to be registered are "registrable". Only "registrable" courses will be attempted. This way, each job iteration will (hopefully)[https://github.com/nicholaspaun/minervaclient/issues/18] either succeed or fail (when no courses are registrable.
+**Summary:** You should use `-R` whenever you use the jobs feature, because `-R` checks whether or not the courses to be registered are "registrable". Only "registrable" courses will be attempted. This way, each job iteration will [hopefully](https://github.com/nicholaspaun/minervaclient/issues/18) either succeed or fail (when no courses are registrable.
 
 By default, the Minervaclient tries its best to make sure you don't miss out on an opportunity to get into a course, and will keep trying despite any indications by Minerva that you wouldn't be able to get into a course. 
 
